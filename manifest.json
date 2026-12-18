@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.0.8",
-    "url": "Merobella-1.0.8-win-x64.exe",
-    "sha256": "e42ba4d7f328eae2c94a57d5bde0016fb4f12b3176a36e32b3274125f9bd844e"
+    "version": "1.0.9",
+    "url": "Merobella-1.0.9-win-x64.exe",
+    "sha256": "217aa6b5929c75df9d420ff85ae42b6d7303ae9c81123e00071cb1a3351bf511"
   },
   "firmware": {
     "arduino:avr:uno": {
-      "version": "1.0.1",
-      "url": "Merobella-firmware-1.0.1-arduino-avr-uno.hex",
-      "sha256": "80527d832eb0d3653133b66cb5687ddc944d994f8d9b70269110f2832c1d90a1"
+      "version": "1.0.2",
+      "url": "Merobella-firmware-1.0.2-arduino-avr-uno.hex",
+      "sha256": "a10a87ca93305656ebc778db9ce9e2812f6bc35a44ed4233abeeae6b8f62d5f8"
     }
   }
 }
