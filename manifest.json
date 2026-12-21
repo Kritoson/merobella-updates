@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.0.9",
-    "url": "Merobella-1.0.9-win-x64.exe",
-    "sha256": "217aa6b5929c75df9d420ff85ae42b6d7303ae9c81123e00071cb1a3351bf511"
+    "version": "1.0.10",
+    "url": "Merobella-1.0.10-win-x64.exe",
+    "sha256": "53baf93648f138fd24728c5e40f0545a3b982826549377b78c1ba337c6c1e90f"
   },
   "firmware": {
     "arduino:avr:uno": {
